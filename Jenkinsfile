@@ -4,7 +4,7 @@ pipeline {
     stages {
         stage('Clone Code') {
             steps {
-                git 'https://github.com/your-repo-link'
+                git 'https://github.com/varshalahane2004-ops/new-cicd-project2.git'
             }
         }
 
